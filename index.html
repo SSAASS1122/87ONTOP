@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>87 | Best Cyber in Israel</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap');
+        
+        :root {
+            --neon-green: #00ff41;
+            --neon-blue: #00f0ff;
+            --dark-bg: #0a0a0a;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            background: linear-gradient(180deg, #0a0a0a 0%, #1a0000 100%);
+            color: var(--neon-green);
+            font-family: 'VT323', monospace;
+            line-height: 1.4;
+            overflow-x: hidden;
+        }
+        
+        .scanline {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(to bottom, transparent 50%, rgba(0, 255, 65, 0.03) 50%);
+            background-size: 100% 4px;
+            pointer-events: none;
+            animation: scan 4s linear infinite;
+            z-index: 9999;
+        }
+        
+        @keyframes scan {
+            0% { transform: translateY(-100%); }
+            100% { transform: translateY(100%); }
+        }
+        
+        header {
+            background: rgba(10, 10, 10, 0.95);
+            border-bottom: 4px solid var(--neon-green);
+            padding: 20px;
+            text-align: center;
+            position: relative;
+        }
+        
+        .logo {
+            font-family: 'Press Start 2P', cursive;
+            font-size: 4rem;
+            text-shadow: 
+                0 0 10px var(--neon-green),
+                0 0 20px var(--neon-green),
+                0 0 40px var(--neon-blue);
+            margin-bottom: 10px;
+            letter-spacing: 8px;
+        }
+        
+        .tagline {
+            font-size: 1.8rem;
+            color: var(--neon-blue);
+            text-shadow: 0 0 15px var(--neon-blue);
+        }
+        
+        .discord-id {
+            background: #111;
+            border: 2px solid var(--neon-green);
+            padding: 8px 20px;
+            display: inline-block;
+            margin-top: 15px;
+            font-size: 1.2rem;
+        }
+        
+        nav {
+            background: #111;
+            padding: 15px;
+            text-align: center;
+            border-bottom: 3px solid var(--neon-green);
+        }
+        
+        nav a {
+            color: var(--neon-green);
+            text-decoration: none;
+            margin: 0 25px;
+            font-size: 1.4rem;
+            transition: all 0.3s;
+        }
+        
+        nav a:hover {
+            color: var(--neon-blue);
+            text-shadow: 0 0 20px var(--neon-blue);
+        }
+        
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        
+        .profile {
+            display: flex;
+            gap: 40px;
+            align-items: center;
+            margin-bottom: 60px;
+            flex-wrap: wrap;
+        }
+        
+        .avatar {
+            width: 280px;
+            height: 280px;
+            border: 6px solid var(--neon-green);
+            box-shadow: 0 0 40px var(--neon-green);
+            background: url('https://i.imgur.com/unknown.jpg') center/cover; /* Replace with real avatar if available */
+            background-color: #222;
+            position: relative;
+        }
+        
+        .avatar::after {
+            content: "87";
+            position: absolute;
+            bottom: 10px;
+            right: 10px;
+            font-size: 4rem;
+            color: var(--neon-green);
+            text-shadow: 0 0 30px black;
+            font-family: 'Press Start 2P', cursive;
+        }
+        
+        .info {
+            flex: 1;
+        }
+        
+        h1 {
+            font-size: 3.5rem;
+            margin-bottom: 10px;
+        }
+        
+        .status {
+            color: #00ff41;
+            font-size: 1.6rem;
+            margin-bottom: 20px;
+        }
+        
+        .section {
+            background: rgba(20, 20, 20, 0.8);
+            border: 3px solid var(--neon-green);
+            padding: 30px;
+            margin-bottom: 40px;
+            box-shadow: 0 0 30px rgba(0, 255, 65, 0.2);
+        }
+        
+        .section h2 {
+            font-size: 2.2rem;
+            margin-bottom: 20px;
+            color: var(--neon-blue);
+            text-shadow: 0 0 10px var(--neon-blue);
+        }
+        
+        .skills {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        
+        .skill {
+            background: #111;
+            padding: 15px;
+            border-left: 6px solid var(--neon-green);
+        }
+        
+        footer {
+            background: #000;
+            text-align: center;
+            padding: 30px;
+            border-top: 4px solid var(--neon-green);
+            font-size: 1.1rem;
+        }
+        
+        .glitch {
+            animation: glitch 1s infinite;
+        }
+        
+        @keyframes glitch {
+            0% { transform: translate(0); }
+            20% { transform: translate(-3px, 3px); }
+            40% { transform: translate(3px, -3px); }
+            60% { transform: translate(-2px, 2px); }
+            80% { transform: translate(2px, -2px); }
+            100% { transform: translate(0); }
+        }
+    </style>
+</head>
+<body>
+    <div class="scanline"></div>
+    
+    <header>
+        <div class="logo glitch">87</div>
+        <div class="tagline">ON TOP • BEST CYBER IN ISRAEL</div>
+        <div class="discord-id">
+            Discord ID: 1245832566981001422
+        </div>
+    </header>
+    
+    <nav>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#achievements">ACHIEVEMENTS</a>
+        <a href="#contact">CONTACT</a>
+    </nav>
+    
+    <div class="container">
+        <div class="profile">
+            <div class="avatar"></div>
+            <div class="info">
+                <h1>87</h1>
+                <div class="status">● ONLINE • THREAT LEVEL: CRITICAL</div>
+                <p style="font-size: 1.6rem; max-width: 600px;">
+                    Israel's most elite cybersecurity operator.<br>
+                    Pentester • Red Teamer • Zero-Day Hunter
+                </p>
+                <br>
+                <p style="font-size: 1.4rem; color: #00f0ff;">
+                    "They don't fear me because I'm the best.<br>
+                    They fear me because I never lose."
+                </p>
+            </div>
+        </div>
+        
+        <div id="about" class="section">
+            <h2>WHO AM I</h2>
+            <p style="font-size: 1.5rem;">
+                Professional hacker and cybersecurity expert based in Israel.<br>
+                Specializing in offensive security, network intrusion, and digital warfare.<br><br>
+                If your system is secure... you haven't met me yet.
+            </p>
+        </div>
+        
+        <div id="skills" class="section">
+            <h2>WEAPONS OF CHOICE</h2>
+            <div class="skills">
+                <div class="skill">• Advanced Pentesting</div>
+                <div class="skill">• Red Team Operations</div>
+                <div class="skill">• Exploit Development</div>
+                <div class="skill">• Social Engineering</div>
+                <div class="skill">• Malware Analysis</div>
+                <div class="skill">• OSINT Mastery</div>
+                <div class="skill">• Wireless Attacks</div>
+                <div class="skill">• Zero Trust Bypass</div>
+            </div>
+        </div>
+        
+        <div id="achievements" class="section">
+            <h2>LEGENDARY STATUS</h2>
+            <ul style="font-size: 1.5rem; line-height: 2.2rem;">
+                <li>→ #1 Cyber Operator in Israel (Self-Proclaimed & Proven)</li>
+                <li>→ Multiple private sector red team victories</li>
+                <li>→ Never been caught (yet)</li>
+                <li>→ Discord username: 87</li>
+            </ul>
+        </div>
+    </div>
+    
+    <footer>
+        <p>© 2026 • 87 — Best Cyber in Israel • All Rights Reserved (or hacked)</p>
+        <p style="margin-top: 10px; font-size: 1.3rem;">
+            Discord ID: <strong>1245832566981001422</strong>
+        </p>
+    </footer>
+
+    <script>
+        // Simple hacker terminal effect
+        console.log("%c87 connected to your system...", "color: #00ff41; font-family: monospace; font-size: 18px;");
+    </script>
+</body>
+</html>
